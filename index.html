@@ -26,6 +26,7 @@ header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px so
 .hwrap{max-width:920px;margin:0 auto;padding:12px 16px 0}
 .htop{display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin-bottom:8px}
 h1{font-size:19px;margin:0;letter-spacing:-.3px}
+h1 .en{font-size:12.5px;font-weight:500;color:var(--sub);letter-spacing:0;margin-left:4px}
 .mode{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:var(--acc2);border:1px solid var(--line)}
 .mode a{text-decoration:none;color:var(--sub);font-size:13.5px;font-weight:500;padding:4px 14px;border-radius:999px;white-space:nowrap}
 .mode a:hover{color:var(--acc)}
@@ -237,6 +238,12 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .relayfig .pe,.socklg .pe{fill:#1f9e8f;background:#1f9e8f}
 .relayfig .pu{fill:var(--line)} .relayfig .pnu{fill:var(--sub)!important}
 .socklg .pk{background:var(--s4)} .socklg .pc{background:var(--acc)} .socklg .pa{background:var(--ok)} .socklg .pb{background:var(--bad)}
+.vcard.vfeat{grid-column:1/-1;border:2px solid var(--s4);background:linear-gradient(90deg,color-mix(in srgb,var(--s4) 16%,var(--card)),var(--card) 70%);padding:14px 16px;box-shadow:0 2px 10px color-mix(in srgb,var(--s4) 22%,transparent)}
+.vcard.vfeat:hover{border-color:var(--s4)}
+.vcard.vfeat .vplay{flex-basis:52px;height:36px}
+.vcard.vfeat .vplay::after{left:21px;top:10px;border-left-width:14px;border-top-width:8px;border-bottom-width:8px}
+.vcard.vfeat .vtitle{font-size:16px;font-weight:700}
+.vbadge{align-self:flex-start;font-size:12px;font-weight:700;color:#1a1300;background:var(--s4);border-radius:999px;padding:2px 10px;margin-bottom:2px}
 footer{max-width:920px;margin:0 auto;padding:10px 16px 40px;color:var(--sub);font-size:12.5px}
 @media (max-width:560px){body{font-size:14px}.formula{font-size:12.5px}}
 @media print{header{position:static}nav,.theme-btn{display:none}section.view{display:block!important;break-before:page}.fc .aa{display:block}.fc .hint{display:none}}
@@ -245,7 +252,7 @@ footer{max-width:920px;margin:0 auto;padding:10px 16px 40px;color:var(--sub);fon
 <body>
 <header><div class="hwrap">
 <div class="htop">
-<h1>승강기기능사</h1>
+<h1>승강기기능사 <span class="en" lang="en">Craftsman Elevator</span></h1>
 <div class="mode" role="tablist" aria-label="노트 선택"><a href="#home" data-m="w" role="tab">필기 노트</a><a href="#prac" data-m="p" role="tab">실기 노트</a></div>
 <span class="updated">최종 업데이트 2026-12-18</span>
 <button type="button" class="theme-btn" id="themeBtn" aria-label="화면 모드 전환"></button>
@@ -280,6 +287,7 @@ footer{max-width:920px;margin:0 auto;padding:10px 16px 40px;color:var(--sub);fon
 <div class="card tw">
 <table>
 <tr><th>구분</th><th>내용</th></tr>
+<tr><td>자격명(영문)</td><td>Craftsman Elevator</td></tr>
 <tr><td>시행 기관</td><td>한국산업인력공단(Q-Net, q-net.or.kr)</td></tr>
 <tr><td>응시 자격</td><td>제한 없음(기능사 등급)</td></tr>
 <tr><td>필기</td><td><b>4과목</b>: 승강기 개론 · 안전관리 · 승강기 보수 · 기계·전기 기초이론<br>객관식 4지 택일 <b>60문항</b>, CBT(컴퓨터 시험), 시험 시간 1시간</td></tr>
@@ -1492,7 +1500,7 @@ Y결선  VL = √3 Vp, IL = Ip       Δ결선  VL = Vp, IL = √3 Ip</div>
 <p class="sub2">YouTube에서 <b>승강기기능사 실기</b>로 찾은 영상을 주제별로 묶고, 각 묶음 안에서 조회수가 높은 순서로 놓았습니다. 누르면 새 탭에서 YouTube가 열립니다. 조회수는 2026-12-18에 확인한 값입니다.</p>
 <h4 class="vgh">시험 소개·공개문제</h4>
 <div class="vlist">
-<a class="vcard" href="https://www.youtube.com/watch?v=BshzSc2CHs8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">승강기기능사 실기 공개문제 10개 핀번호 완전정복!</span><span class="vmeta">전병칠 · 조회수 6.6만회 · 18:47 · 2021년</span></span></a>
+<a class="vcard vfeat" href="https://www.youtube.com/watch?v=BshzSc2CHs8" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vbadge">★ 필수 시청 · 공개문제 핀번호</span><span class="vtitle">승강기기능사 실기 공개문제 10개 핀번호 완전정복!</span><span class="vmeta">전병칠 · 조회수 6.6만회 · 18:47 · 2021년</span></span></a>
 <a class="vcard" href="https://www.youtube.com/watch?v=uyqHgwKlaGQ" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">승강기기능사 실기 과제 예시 - 실기시험 소개</span><span class="vmeta">전병칠 · 조회수 4.2만회 · 8:15 · 2019년</span></span></a>
 <a class="vcard" href="https://www.youtube.com/watch?v=_lW2WQNKhLI" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">승강기기능사 실기 팁 (핀번호1)</span><span class="vmeta">장현호(전기실무) · 조회수 1.4만회 · 16:26 · 2018년</span></span></a>
 </div>
@@ -1503,10 +1511,10 @@ Y결선  VL = √3 Vp, IL = Ip       Δ결선  VL = Vp, IL = √3 Ip</div>
 </div>
 <h4 class="vgh">와이어로프 작업</h4>
 <div class="vlist">
+<a class="vcard vfeat" href="https://www.youtube.com/watch?v=xed02u3RkYg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vbadge">★ 필수 시청 · 와이어로프 작업</span><span class="vtitle">[승강기기능사] 와이어로프 두 가지 방법</span><span class="vmeta">기술닥터 · 조회수 3.1만회 · 10:36 · 2021년</span></span></a>
 <a class="vcard" href="https://www.youtube.com/watch?v=hJjT2qMx8t4" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">엘리베이터 승강기 기능사 실기 와이어로프</span><span class="vmeta">반궁 종각역점 · 조회수 13.6만회 · 8:01 · 2016년</span></span></a>
 <a class="vcard" href="https://www.youtube.com/watch?v=vpDxlOa7nEs" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">실기 로프꼬기 91점!! 와이어로프 꼬는 방법 / 준비물 / 꿀팁</span><span class="vmeta">찜순수 · 조회수 12.7만회 · 9:59 · 2020년</span></span></a>
 <a class="vcard" href="https://www.youtube.com/watch?v=fJp8qAMjebY" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">승강기 기능사 실기 와이어 로프 꼬는 방법</span><span class="vmeta">배흥수 (바람바우) · 조회수 8.3만회 · 6:03 · 2013년</span></span></a>
-<a class="vcard" href="https://www.youtube.com/watch?v=xed02u3RkYg" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">[승강기기능사] 와이어로프 두 가지 방법</span><span class="vmeta">기술닥터 · 조회수 3.1만회 · 10:36 · 2021년</span></span></a>
 <a class="vcard" href="https://www.youtube.com/watch?v=o4SuUYq4_AE" target="_blank" rel="noopener noreferrer"><span class="vplay" aria-hidden="true"></span><span class="vbody"><span class="vtitle">실기 와이어 로프 작업 강의</span><span class="vmeta">에듀피디 임정빈 · 조회수 1.3만회 · 5:17 · 2024년</span></span></a>
 </div>
 <h4 class="vgh">행거롤러</h4>
