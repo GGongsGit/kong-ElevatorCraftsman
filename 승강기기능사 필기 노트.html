@@ -359,6 +359,16 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .photonote{color:var(--sub);font-size:13.5px;margin:4px 0 18px}
 .measfig img{display:block;max-width:620px;width:100%;margin:0 auto;border-radius:10px}
 .measfig .credit{display:block;margin-top:4px;color:var(--sub);font-size:12.5px}
+/* D-day 일정 */
+.dd{display:grid;grid-template-columns:auto 1fr;gap:6px 24px;align-items:center;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:12px;padding:12px 16px;margin:4px 0 18px}
+.dd small{display:block;color:var(--sub);font-size:12.5px}
+.dd>div:first-child b{font-size:36px;line-height:1.2;color:var(--acc);letter-spacing:-1px}
+.dd table{margin:0;font-size:13.5px;width:100%;min-width:0}
+.dd td{border:0;padding:2px 8px;background:none}
+.dd td:first-child{color:var(--sub);white-space:nowrap}
+.dd td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+.ddsrc{grid-column:1/-1;border-top:1px solid var(--line);padding-top:8px;font-size:12.5px;color:var(--sub)}
+@media (max-width:560px){.dd{grid-template-columns:1fr}}
 footer{max-width:920px;margin:0 auto;padding:10px 16px 40px;color:var(--sub);font-size:12.5px}
 @media (max-width:560px){body{font-size:14px}.formula{font-size:12.5px}}
 @media print{header{position:static}nav,.theme-btn{display:none}section.view{display:block!important;break-before:page}.fc .aa{display:block}.fc .hint{display:none}}
@@ -369,7 +379,7 @@ footer{max-width:920px;margin:0 auto;padding:10px 16px 40px;color:var(--sub);fon
 <div class="htop">
 <h1>승강기기능사 <span class="en" lang="en">Craftsman Elevator</span></h1>
 <div class="mode" role="tablist" aria-label="노트 선택"><a href="#home" data-m="w" role="tab">필기 노트</a><a href="#prac" data-m="p" role="tab">실기 노트</a></div>
-<span class="updated">최종 업데이트 2026-12-18</span>
+<span class="updated">최종 업데이트 2026-12-25</span>
 <button type="button" class="theme-btn" id="themeBtn" aria-label="화면 모드 전환"></button>
 </div>
 <nav id="nav">
@@ -396,6 +406,15 @@ footer{max-width:920px;margin:0 auto;padding:10px 16px 40px;color:var(--sub);fon
 <main>
 <!-- ================= HOME ================= -->
 <section class="view" id="v-home">
+<div class="dd" data-exam="필기">
+<div><small>2027년 1회 필기시험 시작까지</small><b>—</b></div>
+<table>
+<tr data-s="2027-1-5" data-e="2027-1-8" data-k="a"><td>원서접수</td><td>2027.1.5(화) ~ 1.8(금)</td><td></td></tr>
+<tr data-s="2027-1-19" data-e="2027-1-23" data-k="x"><td>필기시험</td><td>2027.1.19(화) ~ 1.23(토)</td><td></td></tr>
+<tr data-s="2027-1-29" data-e="2027-1-29" data-k="r"><td>합격발표</td><td>2027.1.29(금)</td><td></td></tr>
+</table>
+<div class="ddsrc">2027년 정기 기능사 1회 기준(고용노동부 공고 제2026-518호). 접수 전 <a href="https://www.q-net.or.kr" target="_blank" rel="noopener noreferrer">큐넷</a>에서 다시 확인하세요.</div>
+</div>
 <h2>시험 한눈에 보기</h2>
 <p class="lead">필기 출제기준의 4과목(승강기 개론, 안전관리, 승강기 보수, 기계·전기 기초이론)대로 탭을 나눴습니다. 출제기준상 한 과목명 아래 묶여 있어 과목별 과락은 없습니다. 분량이 가장 많은 1과목은 1부 종류·구조, 2부 안전장치, 3부 유압·에스컬레이터로 나눠 정리했습니다.</p>
 
@@ -1880,6 +1899,15 @@ Y결선  VL = √3 Vp, IL = Ip       Δ결선  VL = Vp, IL = √3 Ip</div>
 </section>
 <!-- ================= 실기 노트 ================= -->
 <section class="view" id="v-prac">
+<div class="dd" data-exam="실기">
+<div><small>2027년 1회 실기시험 시작까지</small><b>—</b></div>
+<table>
+<tr data-s="2027-2-2" data-e="2027-2-5" data-k="a"><td>원서접수</td><td>2027.2.2(화) ~ 2.5(금)</td><td></td></tr>
+<tr data-s="2027-3-13" data-e="2027-3-31" data-k="x"><td>실기시험</td><td>2027.3.13(토) ~ 3.31(수)</td><td></td></tr>
+<tr data-s="2027-4-9" data-e="2027-4-16" data-k="r"><td>최종발표</td><td>1차 2027.4.9(금) · 2차 4.16(금)</td><td></td></tr>
+</table>
+<div class="ddsrc">2027년 정기 기능사 1회 기준(고용노동부 공고 제2026-518호). 접수 전 <a href="https://www.q-net.or.kr" target="_blank" rel="noopener noreferrer">큐넷</a>에서 다시 확인하세요.</div>
+</div>
 <h2>실기 노트 · 승강기 점검 및 보수작업</h2>
 <p class="lead">실기는 작업형입니다. 공개 자료에서 확인되는 과제는 <b>와이어로프 작업</b>과 <b>승강기 운전제어회로(시퀀스) 구성</b>입니다. 이 순서대로 <b>① 와이어로프 작업 → ② 운전제어회로(기호·기본 회로·시뮬레이터·배선·통전 시험)</b>를 정리하고, 끝에 시험장 체크리스트를 두었습니다.</p>
 
@@ -3067,6 +3095,26 @@ B.push(
   box.querySelectorAll('input[type=checkbox]').forEach(function(c){c.checked=!!data[c.dataset.k];
     c.addEventListener('change',function(){data[c.dataset.k]=c.checked;save(data);});});
   $('pracReset').onclick=function(){data={};save(data);box.querySelectorAll('input[type=checkbox]').forEach(function(c){c.checked=false;});};
+})();
+</script>
+<script>
+/* D-day 일정 카드 */
+(function(){
+  var n=new Date(), t=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+  function dt(v){var a=v.split('-');return new Date(+a[0],a[1]-1,+a[2]);}
+  function d(x){var v=Math.round((x-t)/864e5);return v?'D-'+v:'D-DAY';}
+  var ING={a:'접수 중',x:'진행 중',r:'발표 중'}, END={a:'마감',x:'종료',r:'발표'};
+  document.querySelectorAll('.dd').forEach(function(c){
+    var big=c.querySelector('b'), cap=c.querySelector('small'), name='2027년 1회 '+c.dataset.exam+'시험', R={};
+    c.querySelectorAll('tr').forEach(function(r){
+      var s=dt(r.dataset.s), e=dt(r.dataset.e), k=r.dataset.k; R[k]={s:s,e:e};
+      r.lastElementChild.textContent = t<s||(+t===+s&&k==='r') ? d(s) : t<=e ? ING[k] : END[k];
+    });
+    if(t<R.x.s) big.textContent=d(R.x.s);
+    else if(t<=R.x.e){big.textContent='시험 기간';cap.textContent=name+' 진행 중';}
+    else if(t<=R.r.s){big.textContent=d(R.r.s);cap.textContent=name+' 합격 발표까지';}
+    else{big.textContent='종료';cap.textContent=name+'. 다음 회차는 큐넷에서 확인하세요';}
+  });
 })();
 </script>
 </body>
